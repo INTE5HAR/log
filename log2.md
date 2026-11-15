@@ -1,7 +1,14 @@
-### 1. Waving header
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:faf7f0,50:f3ead8,100:e6d5b0&height=200&section=header&text=Hello%20World&fontSize=54&fontColor=1c1917&fontAlignY=42&fontFamily=Playfair%20Display&stroke=b08d3c&strokeWidth=1.5&animation=fadeIn" alt="Hello World premium waving header" />
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0B0D,35:17130D,70:3A2B17,100:C6A15B&height=220&section=header&text=Hello%20World&fontSize=58&fontColor=F5E9D2&fontAlignY=42&fontFamily=Playfair%20Display&animation=fadeIn"
+    width="100%"
+    alt="Hello World"
+  />
+</p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=500&size=20&pause=1200&color=8B6B23&center=true&vCenter=true&width=600&height=40&lines=Crafted+with+care;Built+in+Java" alt="Typing tagline" />
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=500&size=22&pause=1500&color=C6A15B&center=true&vCenter=true&width=600&height=45&lines=Crafted+with+care;Built+in+Java"
+    alt="Crafted with care, built in Java"
+  />
 </p>
