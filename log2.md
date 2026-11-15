@@ -1,14 +1,21 @@
-<p align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0B0D,35:17130D,70:3A2B17,100:C6A15B&height=220&section=header&text=Hello%20World&fontSize=58&fontColor=F5E9D2&fontAlignY=42&fontFamily=Playfair%20Display&animation=fadeIn"
-    width="100%"
-    alt="Hello World"
-  />
-</p>
+<!-- PREMIUM README HEADER -->
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=500&size=22&pause=1500&color=C6A15B&center=true&vCenter=true&width=600&height=45&lines=Crafted+with+care;Built+in+Java"
-    alt="Crafted with care, built in Java"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:08090B,25:12100D,55:302313,80:72552E,100:B89558&height=260&section=header&text=Hello%20World&fontSize=76&fontColor=F5EBD8&fontAlign=50&fontAlignY=39&fontFamily=Playfair%20Display&stroke=B89558&strokeWidth=1&animation=fadeIn&desc=CRAFTED%20WITH%20CARE%20%7C%20BUILT%20IN%20JAVA&descSize=18&descAlign=50&descAlignY=63"
+    width="100%"
+    alt="Hello World - Crafted with care, built in Java"
+  />
+</p>
+
+<!-- CONTENT STARTS HERE -->
+
+<!-- PREMIUM README FOOTER -->
+
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:B89558,50:302313,100:08090B&height=100&section=footer"
+    width="100%"
+    alt=""
   />
 </p>
